@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdaSaya</title>
+    <link rel="stylesheet" href="style/as_style.css">
+    <script src="script/calc.js" defer></script>
+</head>
+<body>
+    <header>
+        <div id="header-block">
+            <h1>Pinjaman AdaSaya</h1>
+        </div>
+        
+    </header>
+    <main>
+        <div id="form-container">
+            <h2>Kalkulator biaya pinjaman</h2>
+            <form id="loan-form">
+            <div class="info-form">
+                <label for="pinjaman">Jumlah Pinjaman (Rp.):</label>
+                <input type="number" id="pinjaman" name="pinjaman" required> 
+            </div>
+            
+            <div class="info-form">
+                <label for="waktu-bulan">Total pembayaran (bulan):</label>
+                <input type="number" id="waktu-bulan" name="waktu-bulan" required>
+            </div>
+            
+            <button type="submit">Calculate</button>
+        </form>
+        </div>
+
+        <div id="result">
+            <p>Jumlah pinjaman yang perlu dibayaar:</p>
+            <p class="result-text">Perbulan: <strong id="result-text-monthly">Rp. 100,00</strong></p>
+            <p class="result-text">Total: <strong id="result-text-total">Rp. 100,00</strong></p>
+        </div>
+
+        <div id="info-text">
+            <p >*Bunga pinjaman dari layanan AdaSaya bernilai 3%. Untuk detail lebih lanjut mengenai ketentuan peminjaman dapat dilihat melalui <a href="missing.html"> Terms & Condition</a></p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Pinjaman AdaSaya</p>
+
+    </footer>
+    
+</body>
+</html>

@@ -7,13 +7,39 @@
 header{
     display: flex;
     justify-content: space-between;
-    flex-direction: column;
+    flex-direction: row;
 
     background-color: black;
     color: gold;
     text-align: center;
     width: 100%;
+    padding-left: 10px;
     
+}
+
+#header-nav{
+    text-align: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+nav ul li{
+
+    background-color: whitesmoke;
+}
+
+nav ul li a{
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: black;
+    color: white;
 }
 
 footer{
