@@ -1,3 +1,6 @@
+document.title = "Tic Tac Toe Game";
+// document.h2 = "Tic Tac Toe Game";
+
 
 function checkWin(){
     const cells = document.querySelectorAll('.ttt-cell');
